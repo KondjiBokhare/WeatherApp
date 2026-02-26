@@ -1,0 +1,2042 @@
+[
+  {
+    "city": "Adilabad"
+  },
+  {
+    "city": "Agar Malwa"
+  },
+  {
+    "city": "Agra"
+  },
+  {
+    "city": "Ahmedabad"
+  },
+  {
+    "city": "Ahmednagar"
+  },
+  {
+    "city": "Aizawl"
+  },
+  {
+    "city": "Ajmer"
+  },
+  {
+    "city": "Akola"
+  },
+  {
+    "city": "Alappuzha"
+  },
+  {
+    "city": "Aligarh"
+  },
+  {
+    "city": "Alipurduar"
+  },
+  {
+    "city": "Alirajpur"
+  },
+  {
+    "city": "Almora"
+  },
+  {
+    "city": "Alwar"
+  },
+  {
+    "city": "Ambala"
+  },
+  {
+    "city": "Ambedkar Nagar"
+  },
+  {
+    "city": "Amethi"
+  },
+  {
+    "city": "Amravati"
+  },
+  {
+    "city": "Amreli"
+  },
+  {
+    "city": "Amritsar"
+  },
+  {
+    "city": "Anand"
+  },
+  {
+    "city": "Anantapur"
+  },
+  {
+    "city": "Anantnag"
+  },
+  {
+    "city": "Angul"
+  },
+  {
+    "city": "Anjaw"
+  },
+  {
+    "city": "Anuppur"
+  },
+  {
+    "city": "Araria"
+  },
+  {
+    "city": "Ariyalur"
+  },
+  {
+    "city": "Arwal"
+  },
+  {
+    "city": "Ashoknagar"
+  },
+  {
+    "city": "Auraiya"
+  },
+  {
+    "city": "Aurangabad"
+  },
+  {
+    "city": "Aurangabad"
+  },
+  {
+    "city": "Ayodhya"
+  },
+  {
+    "city": "Azamgarh"
+  },
+  {
+    "city": "Bagalkot"
+  },
+  {
+    "city": "Bageshwar"
+  },
+  {
+    "city": "Baghpat"
+  },
+  {
+    "city": "Bahraich"
+  },
+  {
+    "city": "Baksa"
+  },
+  {
+    "city": "Balaghat"
+  },
+  {
+    "city": "Balangir"
+  },
+  {
+    "city": "Balasore"
+  },
+  {
+    "city": "Ballia"
+  },
+  {
+    "city": "Balod"
+  },
+  {
+    "city": "Baloda Bazar"
+  },
+  {
+    "city": "Balrampur"
+  },
+  {
+    "city": "Balrampur"
+  },
+  {
+    "city": "Banaskantha"
+  },
+  {
+    "city": "Banda"
+  },
+  {
+    "city": "Bandipora"
+  },
+  {
+    "city": "Banka"
+  },
+  {
+    "city": "Bankura"
+  },
+  {
+    "city": "Banswara"
+  },
+  {
+    "city": "Barabanki"
+  },
+  {
+    "city": "Baramulla"
+  },
+  {
+    "city": "Baran"
+  },
+  {
+    "city": "Bareilly"
+  },
+  {
+    "city": "Bargarh"
+  },
+  {
+    "city": "Barmer"
+  },
+  {
+    "city": "Barnala"
+  },
+  {
+    "city": "Barpeta"
+  },
+  {
+    "city": "Barwani"
+  },
+  {
+    "city": "Bastar"
+  },
+  {
+    "city": "Basti"
+  },
+  {
+    "city": "Bathinda"
+  },
+  {
+    "city": "Beed"
+  },
+  {
+    "city": "Begusarai"
+  },
+  {
+    "city": "Belagavi"
+  },
+  {
+    "city": "Bellary"
+  },
+  {
+    "city": "Bemetara"
+  },
+  {
+    "city": "Bengaluru Rural"
+  },
+  {
+    "city": "Bengaluru Urban"
+  },
+  {
+    "city": "Betul"
+  },
+  {
+    "city": "Bhadradri Kothagudem"
+  },
+  {
+    "city": "Bhagalpur"
+  },
+  {
+    "city": "Bhandara"
+  },
+  {
+    "city": "Bharatpur"
+  },
+  {
+    "city": "Bharuch"
+  },
+  {
+    "city": "Bhavnagar"
+  },
+  {
+    "city": "Bhilwara"
+  },
+  {
+    "city": "Bhind"
+  },
+  {
+    "city": "Bhiwani"
+  },
+  {
+    "city": "Bhojpur"
+  },
+  {
+    "city": "Bhopal"
+  },
+  {
+    "city": "Bidar"
+  },
+  {
+    "city": "Bijapur"
+  },
+  {
+    "city": "Bijapur"
+  },
+  {
+    "city": "Bijnor"
+  },
+  {
+    "city": "Bikaner"
+  },
+  {
+    "city": "Bilaspur"
+  },
+  {
+    "city": "Bilaspur"
+  },
+  {
+    "city": "Birbhum"
+  },
+  {
+    "city": "Bishnupur"
+  },
+  {
+    "city": "Bokaro"
+  },
+  {
+    "city": "Bongaigaon"
+  },
+  {
+    "city": "Botad"
+  },
+  {
+    "city": "Boudh"
+  },
+  {
+    "city": "Budaun"
+  },
+  {
+    "city": "Budgam"
+  },
+  {
+    "city": "Bulandshahr"
+  },
+  {
+    "city": "Buldhana"
+  },
+  {
+    "city": "Bundi"
+  },
+  {
+    "city": "Burhanpur"
+  },
+  {
+    "city": "Buxar"
+  },
+  {
+    "city": "Cachar"
+  },
+  {
+    "city": "Central Delhi"
+  },
+  {
+    "city": "Chamarajanagar"
+  },
+  {
+    "city": "Chamba"
+  },
+  {
+    "city": "Chamoli"
+  },
+  {
+    "city": "Champawat"
+  },
+  {
+    "city": "Champhai"
+  },
+  {
+    "city": "Chandauli"
+  },
+  {
+    "city": "Chandel"
+  },
+  {
+    "city": "Chandigarh"
+  },
+  {
+    "city": "Chandrapur"
+  },
+  {
+    "city": "Changlang"
+  },
+  {
+    "city": "Charaideo"
+  },
+  {
+    "city": "Charkhi Dadri"
+  },
+  {
+    "city": "Chatra"
+  },
+  {
+    "city": "Chennai"
+  },
+  {
+    "city": "Chhatarpur"
+  },
+  {
+    "city": "Chhindwara"
+  },
+  {
+    "city": "Chikkaballapur"
+  },
+  {
+    "city": "Chikkamagaluru"
+  },
+  {
+    "city": "Chirang"
+  },
+  {
+    "city": "Chitradurga"
+  },
+  {
+    "city": "Chitrakoot"
+  },
+  {
+    "city": "Chittoor"
+  },
+  {
+    "city": "Chittorgarh"
+  },
+  {
+    "city": "Churu"
+  },
+  {
+    "city": "Coimbatore"
+  },
+  {
+    "city": "Cooch Behar"
+  },
+  {
+    "city": "Cuddalore"
+  },
+  {
+    "city": "Cuttack"
+  },
+  {
+    "city": "Dadra and Nagar Haveli"
+  },
+  {
+    "city": "Dahod"
+  },
+  {
+    "city": "Dakshin Dinajpur"
+  },
+  {
+    "city": "Dakshina Kannada"
+  },
+  {
+    "city": "Daman"
+  },
+  {
+    "city": "Damoh"
+  },
+  {
+    "city": "Dangs"
+  },
+  {
+    "city": "Dantewada"
+  },
+  {
+    "city": "Darbhanga"
+  },
+  {
+    "city": "Darjeeling"
+  },
+  {
+    "city": "Darrang"
+  },
+  {
+    "city": "Datia"
+  },
+  {
+    "city": "Dausa"
+  },
+  {
+    "city": "Davanagere"
+  },
+  {
+    "city": "Dehradun"
+  },
+  {
+    "city": "Deoghar"
+  },
+  {
+    "city": "Deoria"
+  },
+  {
+    "city": "Devbhumi Dwarka"
+  },
+  {
+    "city": "Dewas"
+  },
+  {
+    "city": "Dhalai"
+  },
+  {
+    "city": "Dhamtari"
+  },
+  {
+    "city": "Dhanbad"
+  },
+  {
+    "city": "Dhar"
+  },
+  {
+    "city": "Dharmapuri"
+  },
+  {
+    "city": "Dharwad"
+  },
+  {
+    "city": "Dhemaji"
+  },
+  {
+    "city": "Dhenkanal"
+  },
+  {
+    "city": "Dholpur"
+  },
+  {
+    "city": "Dhubri"
+  },
+  {
+    "city": "Dhule"
+  },
+  {
+    "city": "Dibang Valley"
+  },
+  {
+    "city": "Dibrugarh"
+  },
+  {
+    "city": "Dima Hasao"
+  },
+  {
+    "city": "Dimapur"
+  },
+  {
+    "city": "Dindigul"
+  },
+  {
+    "city": "Dindori"
+  },
+  {
+    "city": "Diu"
+  },
+  {
+    "city": "Doda"
+  },
+  {
+    "city": "Dumka"
+  },
+  {
+    "city": "Dungarpur"
+  },
+  {
+    "city": "Durg"
+  },
+  {
+    "city": "East Champaran"
+  },
+  {
+    "city": "East Delhi"
+  },
+  {
+    "city": "East Garo Hills"
+  },
+  {
+    "city": "East Godavari"
+  },
+  {
+    "city": "East Jaintia Hills"
+  },
+  {
+    "city": "East Kameng"
+  },
+  {
+    "city": "East Khasi Hills"
+  },
+  {
+    "city": "East Siang"
+  },
+  {
+    "city": "East Singhbhum"
+  },
+  {
+    "city": "Ernakulam"
+  },
+  {
+    "city": "Erode"
+  },
+  {
+    "city": "Etah"
+  },
+  {
+    "city": "Etawah"
+  },
+  {
+    "city": "Faridabad"
+  },
+  {
+    "city": "Faridkot"
+  },
+  {
+    "city": "Farrukhabad"
+  },
+  {
+    "city": "Fatehabad"
+  },
+  {
+    "city": "Fatehgarh Sahib"
+  },
+  {
+    "city": "Fatehpur"
+  },
+  {
+    "city": "Fazilka"
+  },
+  {
+    "city": "Firozabad"
+  },
+  {
+    "city": "Firozpur"
+  },
+  {
+    "city": "Gadag"
+  },
+  {
+    "city": "Gadchiroli"
+  },
+  {
+    "city": "Gajapati"
+  },
+  {
+    "city": "Ganderbal"
+  },
+  {
+    "city": "Gandhinagar"
+  },
+  {
+    "city": "Ganganagar"
+  },
+  {
+    "city": "Ganjam"
+  },
+  {
+    "city": "Garhwa"
+  },
+  {
+    "city": "Gariaband"
+  },
+  {
+    "city": "Gautam Buddha Nagar"
+  },
+  {
+    "city": "Gaya"
+  },
+  {
+    "city": "Ghaziabad"
+  },
+  {
+    "city": "Ghazipur"
+  },
+  {
+    "city": "Gir Somnath"
+  },
+  {
+    "city": "Giridih"
+  },
+  {
+    "city": "Goalpara"
+  },
+  {
+    "city": "Godda"
+  },
+  {
+    "city": "Golaghat"
+  },
+  {
+    "city": "Gomati"
+  },
+  {
+    "city": "Gonda"
+  },
+  {
+    "city": "Gondia"
+  },
+  {
+    "city": "Gopalganj"
+  },
+  {
+    "city": "Gorakhpur"
+  },
+  {
+    "city": "Gumla"
+  },
+  {
+    "city": "Guna"
+  },
+  {
+    "city": "Guntur"
+  },
+  {
+    "city": "Gurdaspur"
+  },
+  {
+    "city": "Gurugram"
+  },
+  {
+    "city": "Gwalior"
+  },
+  {
+    "city": "Hailakandi"
+  },
+  {
+    "city": "Hamirpur"
+  },
+  {
+    "city": "Hamirpur"
+  },
+  {
+    "city": "Hanumangarh"
+  },
+  {
+    "city": "Hapur"
+  },
+  {
+    "city": "Hardoi"
+  },
+  {
+    "city": "Haridwar"
+  },
+  {
+    "city": "Hassan"
+  },
+  {
+    "city": "Hathras"
+  },
+  {
+    "city": "Haveri"
+  },
+  {
+    "city": "Hazaribagh"
+  },
+  {
+    "city": "Hingoli"
+  },
+  {
+    "city": "Hisar"
+  },
+  {
+    "city": "Hojai"
+  },
+  {
+    "city": "Hooghly"
+  },
+  {
+    "city": "Hoshangabad"
+  },
+  {
+    "city": "Hoshiarpur"
+  },
+  {
+    "city": "Howrah"
+  },
+  {
+    "city": "Idukki"
+  },
+  {
+    "city": "Imphal East"
+  },
+  {
+    "city": "Imphal West"
+  },
+  {
+    "city": "Indore"
+  },
+  {
+    "city": "Jabalpur"
+  },
+  {
+    "city": "Jagatsinghpur"
+  },
+  {
+    "city": "Jaintia Hills"
+  },
+  {
+    "city": "Jaipur"
+  },
+  {
+    "city": "Jaisalmer"
+  },
+  {
+    "city": "Jajpur"
+  },
+  {
+    "city": "Jalandhar"
+  },
+  {
+    "city": "Jalaun"
+  },
+  {
+    "city": "Jalgaon"
+  },
+  {
+    "city": "Jalna"
+  },
+  {
+    "city": "Jalore"
+  },
+  {
+    "city": "Jalpaiguri"
+  },
+  {
+    "city": "Jammu"
+  },
+  {
+    "city": "Jamnagar"
+  },
+  {
+    "city": "Jamtara"
+  },
+  {
+    "city": "Jamui"
+  },
+  {
+    "city": "Jangaon"
+  },
+  {
+    "city": "Janjgir-Champa"
+  },
+  {
+    "city": "Jashpur"
+  },
+  {
+    "city": "Jaunpur"
+  },
+  {
+    "city": "Jehanabad"
+  },
+  {
+    "city": "Jhabua"
+  },
+  {
+    "city": "Jhajjar"
+  },
+  {
+    "city": "Jhalawar"
+  },
+  {
+    "city": "Jhansi"
+  },
+  {
+    "city": "Jharsuguda"
+  },
+  {
+    "city": "Jhunjhunu"
+  },
+  {
+    "city": "Jind"
+  },
+  {
+    "city": "Jodhpur"
+  },
+  {
+    "city": "Jogulamba Gadwal"
+  },
+  {
+    "city": "Jorhat"
+  },
+  {
+    "city": "Junagadh"
+  },
+  {
+    "city": "Kabirdham"
+  },
+  {
+    "city": "Kachchh"
+  },
+  {
+    "city": "Kaimur"
+  },
+  {
+    "city": "Kaithal"
+  },
+  {
+    "city": "Kakinada"
+  },
+  {
+    "city": "Kalaburagi"
+  },
+  {
+    "city": "Kalahandi"
+  },
+  {
+    "city": "Kalimpong"
+  },
+  {
+    "city": "Kallakurichi"
+  },
+  {
+    "city": "Kamareddy"
+  },
+  {
+    "city": "Kamrup"
+  },
+  {
+    "city": "Kamrup Metropolitan"
+  },
+  {
+    "city": "Kanchipuram"
+  },
+  {
+    "city": "Kandhamal"
+  },
+  {
+    "city": "Kangra"
+  },
+  {
+    "city": "Kanker"
+  },
+  {
+    "city": "Kannauj"
+  },
+  {
+    "city": "Kannur"
+  },
+  {
+    "city": "Kanpur Dehat"
+  },
+  {
+    "city": "Kanpur Nagar"
+  },
+  {
+    "city": "Kanyakumari"
+  },
+  {
+    "city": "Kapurthala"
+  },
+  {
+    "city": "Karaikal"
+  },
+  {
+    "city": "Karauli"
+  },
+  {
+    "city": "Karbi Anglong"
+  },
+  {
+    "city": "Kargil"
+  },
+  {
+    "city": "Karimganj"
+  },
+  {
+    "city": "Karimnagar"
+  },
+  {
+    "city": "Karnal"
+  },
+  {
+    "city": "Karur"
+  },
+  {
+    "city": "Kasaragod"
+  },
+  {
+    "city": "Kathua"
+  },
+  {
+    "city": "Katihar"
+  },
+  {
+    "city": "Katni"
+  },
+  {
+    "city": "Kaushambi"
+  },
+  {
+    "city": "Kendrapara"
+  },
+  {
+    "city": "Kendujhar"
+  },
+  {
+    "city": "Khagaria"
+  },
+  {
+    "city": "Khammam"
+  },
+  {
+    "city": "Khandwa"
+  },
+  {
+    "city": "Khargone"
+  },
+  {
+    "city": "Kheda"
+  },
+  {
+    "city": "Kheri"
+  },
+  {
+    "city": "Khordha"
+  },
+  {
+    "city": "Khowai"
+  },
+  {
+    "city": "Khunti"
+  },
+  {
+    "city": "Kinnaur"
+  },
+  {
+    "city": "Kiphire"
+  },
+  {
+    "city": "Kishanganj"
+  },
+  {
+    "city": "Kishtwar"
+  },
+  {
+    "city": "Kodagu"
+  },
+  {
+    "city": "Koderma"
+  },
+  {
+    "city": "Kohima"
+  },
+  {
+    "city": "Kokrajhar"
+  },
+  {
+    "city": "Kolar"
+  },
+  {
+    "city": "Kolhapur"
+  },
+  {
+    "city": "Kolkata"
+  },
+  {
+    "city": "Kollam"
+  },
+  {
+    "city": "Koppal"
+  },
+  {
+    "city": "Koraput"
+  },
+  {
+    "city": "Korba"
+  },
+  {
+    "city": "Koriya"
+  },
+  {
+    "city": "Kota"
+  },
+  {
+    "city": "Kottayam"
+  },
+  {
+    "city": "Kozhikode"
+  },
+  {
+    "city": "Kra Daadi"
+  },
+  {
+    "city": "Krishna"
+  },
+  {
+    "city": "Krishnagiri"
+  },
+  {
+    "city": "Kulgam"
+  },
+  {
+    "city": "Kullu"
+  },
+  {
+    "city": "Kupwara"
+  },
+  {
+    "city": "Kurnool"
+  },
+  {
+    "city": "Kurukshetra"
+  },
+  {
+    "city": "Kurung Kumey"
+  },
+  {
+    "city": "Kushinagar"
+  },
+  {
+    "city": "Lahaul and Spiti"
+  },
+  {
+    "city": "Lakhimpur"
+  },
+  {
+    "city": "Lakhimpur Kheri"
+  },
+  {
+    "city": "Lakhisarai"
+  },
+  {
+    "city": "Lakshadweep"
+  },
+  {
+    "city": "Lalitpur"
+  },
+  {
+    "city": "Latehar"
+  },
+  {
+    "city": "Latur"
+  },
+  {
+    "city": "Leh"
+  },
+  {
+    "city": "Lohardaga"
+  },
+  {
+    "city": "Lohit"
+  },
+  {
+    "city": "Longding"
+  },
+  {
+    "city": "Longleng"
+  },
+  {
+    "city": "Lower Dibang Valley"
+  },
+  {
+    "city": "Lower Siang"
+  },
+  {
+    "city": "Lower Subansiri"
+  },
+  {
+    "city": "Lucknow"
+  },
+  {
+    "city": "Ludhiana"
+  },
+  {
+    "city": "Madhepura"
+  },
+  {
+    "city": "Madhubani"
+  },
+  {
+    "city": "Madurai"
+  },
+  {
+    "city": "Maharajganj"
+  },
+  {
+    "city": "Mahasamund"
+  },
+  {
+    "city": "Mahbubabad"
+  },
+  {
+    "city": "Mahbubnagar"
+  },
+  {
+    "city": "Mahe"
+  },
+  {
+    "city": "Mahendragarh"
+  },
+  {
+    "city": "Mahisagar"
+  },
+  {
+    "city": "Mahoba"
+  },
+  {
+    "city": "Mainpuri"
+  },
+  {
+    "city": "Malappuram"
+  },
+  {
+    "city": "Maldah"
+  },
+  {
+    "city": "Malkangiri"
+  },
+  {
+    "city": "Mamit"
+  },
+  {
+    "city": "Mandi"
+  },
+  {
+    "city": "Mandla"
+  },
+  {
+    "city": "Mandsaur"
+  },
+  {
+    "city": "Mandya"
+  },
+  {
+    "city": "Mansa"
+  },
+  {
+    "city": "Mathura"
+  },
+  {
+    "city": "Mau"
+  },
+  {
+    "city": "Mayiladuthurai"
+  },
+  {
+    "city": "Mayurbhanj"
+  },
+  {
+    "city": "Medak"
+  },
+  {
+    "city": "Medchal\u2013Malkajgiri"
+  },
+  {
+    "city": "Meerut"
+  },
+  {
+    "city": "Mehsana"
+  },
+  {
+    "city": "Mewat"
+  },
+  {
+    "city": "Mirzapur"
+  },
+  {
+    "city": "Moga"
+  },
+  {
+    "city": "Mokokchung"
+  },
+  {
+    "city": "Mon"
+  },
+  {
+    "city": "Moradabad"
+  },
+  {
+    "city": "Morbi"
+  },
+  {
+    "city": "Morena"
+  },
+  {
+    "city": "Mumbai City"
+  },
+  {
+    "city": "Mumbai Suburban"
+  },
+  {
+    "city": "Mungeli"
+  },
+  {
+    "city": "Munger"
+  },
+  {
+    "city": "Murshidabad"
+  },
+  {
+    "city": "Muzaffarnagar"
+  },
+  {
+    "city": "Muzaffarpur"
+  },
+  {
+    "city": "Mysuru"
+  },
+  {
+    "city": "Nabarangpur"
+  },
+  {
+    "city": "Nadia"
+  },
+  {
+    "city": "Nagaon"
+  },
+  {
+    "city": "Nagapattinam"
+  },
+  {
+    "city": "Nagaur"
+  },
+  {
+    "city": "Nagpur"
+  },
+  {
+    "city": "Nainital"
+  },
+  {
+    "city": "Nalanda"
+  },
+  {
+    "city": "Nalbari"
+  },
+  {
+    "city": "Nalgonda"
+  },
+  {
+    "city": "Namakkal"
+  },
+  {
+    "city": "Namsai"
+  },
+  {
+    "city": "Nanded"
+  },
+  {
+    "city": "Nandurbar"
+  },
+  {
+    "city": "Narayanpet"
+  },
+  {
+    "city": "Narayanpur"
+  },
+  {
+    "city": "Narmada"
+  },
+  {
+    "city": "Narsinghpur"
+  },
+  {
+    "city": "Nashik"
+  },
+  {
+    "city": "Navsari"
+  },
+  {
+    "city": "Nawada"
+  },
+  {
+    "city": "Nawanshahr"
+  },
+  {
+    "city": "Nayagarh"
+  },
+  {
+    "city": "Neemuch"
+  },
+  {
+    "city": "Nellore"
+  },
+  {
+    "city": "New Delhi"
+  },
+  {
+    "city": "Nicobar"
+  },
+  {
+    "city": "Nilgiris"
+  },
+  {
+    "city": "Nirmal"
+  },
+  {
+    "city": "Niwari"
+  },
+  {
+    "city": "Nizamabad"
+  },
+  {
+    "city": "North 24 Parganas"
+  },
+  {
+    "city": "North Delhi"
+  },
+  {
+    "city": "North East Delhi"
+  },
+  {
+    "city": "North Garo Hills"
+  },
+  {
+    "city": "North Goa"
+  },
+  {
+    "city": "North Sikkim"
+  },
+  {
+    "city": "North Tripura"
+  },
+  {
+    "city": "North West Delhi"
+  },
+  {
+    "city": "Nuapada"
+  },
+  {
+    "city": "Osmanabad"
+  },
+  {
+    "city": "Pakur"
+  },
+  {
+    "city": "Palakkad"
+  },
+  {
+    "city": "Palamu"
+  },
+  {
+    "city": "Palghar"
+  },
+  {
+    "city": "Pali"
+  },
+  {
+    "city": "Palwal"
+  },
+  {
+    "city": "Panchkula"
+  },
+  {
+    "city": "Panchmahal"
+  },
+  {
+    "city": "Panipat"
+  },
+  {
+    "city": "Panna"
+  },
+  {
+    "city": "Papum Pare"
+  },
+  {
+    "city": "Parbhani"
+  },
+  {
+    "city": "Paschim Bardhaman"
+  },
+  {
+    "city": "Paschim Medinipur"
+  },
+  {
+    "city": "Patan"
+  },
+  {
+    "city": "Pathanamthitta"
+  },
+  {
+    "city": "Pathankot"
+  },
+  {
+    "city": "Patiala"
+  },
+  {
+    "city": "Patna"
+  },
+  {
+    "city": "Pauri Garhwal"
+  },
+  {
+    "city": "Perambalur"
+  },
+  {
+    "city": "Peren"
+  },
+  {
+    "city": "Phek"
+  },
+  {
+    "city": "Pilibhit"
+  },
+  {
+    "city": "Pithoragarh"
+  },
+  {
+    "city": "Prakasam"
+  },
+  {
+    "city": "Pratapgarh"
+  },
+  {
+    "city": "Pratapgarh"
+  },
+  {
+    "city": "Puducherry"
+  },
+  {
+    "city": "Pudukottai"
+  },
+  {
+    "city": "Pulwama"
+  },
+  {
+    "city": "Pune"
+  },
+  {
+    "city": "Purba Bardhaman"
+  },
+  {
+    "city": "Purba Medinipur"
+  },
+  {
+    "city": "Puri"
+  },
+  {
+    "city": "Purnia"
+  },
+  {
+    "city": "Purulia"
+  },
+  {
+    "city": "Raebareli"
+  },
+  {
+    "city": "Raichur"
+  },
+  {
+    "city": "Raigad"
+  },
+  {
+    "city": "Raigarh"
+  },
+  {
+    "city": "Raipur"
+  },
+  {
+    "city": "Raisen"
+  },
+  {
+    "city": "Rajanna Sircilla"
+  },
+  {
+    "city": "Rajgarh"
+  },
+  {
+    "city": "Rajkot"
+  },
+  {
+    "city": "Rajnandgaon"
+  },
+  {
+    "city": "Rajouri"
+  },
+  {
+    "city": "Rajsamand"
+  },
+  {
+    "city": "Ramanagara"
+  },
+  {
+    "city": "Ramanathapuram"
+  },
+  {
+    "city": "Ramgarh"
+  },
+  {
+    "city": "Rampur"
+  },
+  {
+    "city": "Ranchi"
+  },
+  {
+    "city": "Rangareddy"
+  },
+  {
+    "city": "Ratlam"
+  },
+  {
+    "city": "Ratnagiri"
+  },
+  {
+    "city": "Rayagada"
+  },
+  {
+    "city": "Reasi"
+  },
+  {
+    "city": "Rewa"
+  },
+  {
+    "city": "Rewari"
+  },
+  {
+    "city": "Ri Bhoi"
+  },
+  {
+    "city": "Rohtak"
+  },
+  {
+    "city": "Rohtas"
+  },
+  {
+    "city": "Rudraprayag"
+  },
+  {
+    "city": "Rupnagar"
+  },
+  {
+    "city": "Sabarkantha"
+  },
+  {
+    "city": "Sagar"
+  },
+  {
+    "city": "Saharanpur"
+  },
+  {
+    "city": "Saharsa"
+  },
+  {
+    "city": "Sahibganj"
+  },
+  {
+    "city": "Saiha"
+  },
+  {
+    "city": "Salem"
+  },
+  {
+    "city": "Samastipur"
+  },
+  {
+    "city": "Samba"
+  },
+  {
+    "city": "Sambalpur"
+  },
+  {
+    "city": "Sambhal"
+  },
+  {
+    "city": "Sangareddy"
+  },
+  {
+    "city": "Sangli"
+  },
+  {
+    "city": "Sangrur"
+  },
+  {
+    "city": "Sant Kabir Nagar"
+  },
+  {
+    "city": "Sant Ravidas Nagar"
+  },
+  {
+    "city": "Saran"
+  },
+  {
+    "city": "Satara"
+  },
+  {
+    "city": "Satna"
+  },
+  {
+    "city": "Sawai Madhopur"
+  },
+  {
+    "city": "Sehore"
+  },
+  {
+    "city": "Senapati"
+  },
+  {
+    "city": "Seoni"
+  },
+  {
+    "city": "Sepahijala"
+  },
+  {
+    "city": "Serchhip"
+  },
+  {
+    "city": "Shahdol"
+  },
+  {
+    "city": "Shahid Bhagat Singh Nagar"
+  },
+  {
+    "city": "Shahjahanpur"
+  },
+  {
+    "city": "Shajapur"
+  },
+  {
+    "city": "Shamli"
+  },
+  {
+    "city": "Sheikhpura"
+  },
+  {
+    "city": "Sheohar"
+  },
+  {
+    "city": "Sheopur"
+  },
+  {
+    "city": "Shimla"
+  },
+  {
+    "city": "Shivamogga"
+  },
+  {
+    "city": "Shivpuri"
+  },
+  {
+    "city": "Shopian"
+  },
+  {
+    "city": "Shravasti"
+  },
+  {
+    "city": "Siddharthnagar"
+  },
+  {
+    "city": "Sidhi"
+  },
+  {
+    "city": "Sikar"
+  },
+  {
+    "city": "Simdega"
+  },
+  {
+    "city": "Sindhudurg"
+  },
+  {
+    "city": "Singrauli"
+  },
+  {
+    "city": "Sirmaur"
+  },
+  {
+    "city": "Sirohi"
+  },
+  {
+    "city": "Sirsa"
+  },
+  {
+    "city": "Sitamarhi"
+  },
+  {
+    "city": "Sitapur"
+  },
+  {
+    "city": "Sivaganga"
+  },
+  {
+    "city": "Sivasagar"
+  },
+  {
+    "city": "Siwan"
+  },
+  {
+    "city": "Solan"
+  },
+  {
+    "city": "Solapur"
+  },
+  {
+    "city": "Sonbhadra"
+  },
+  {
+    "city": "Sonipat"
+  },
+  {
+    "city": "Sonitpur"
+  },
+  {
+    "city": "South 24 Parganas"
+  },
+  {
+    "city": "South Delhi"
+  },
+  {
+    "city": "South Garo Hills"
+  },
+  {
+    "city": "South Goa"
+  },
+  {
+    "city": "South Sikkim"
+  },
+  {
+    "city": "South Tripura"
+  },
+  {
+    "city": "South West Delhi"
+  },
+  {
+    "city": "Sri Ganganagar"
+  },
+  {
+    "city": "Sri Muktsar Sahib"
+  },
+  {
+    "city": "Sri Potti Sriramulu Nellore"
+  },
+  {
+    "city": "Srinagar"
+  },
+  {
+    "city": "Subarnapur"
+  },
+  {
+    "city": "Sukma"
+  },
+  {
+    "city": "Sultanpur"
+  },
+  {
+    "city": "Sundargarh"
+  },
+  {
+    "city": "Supaul"
+  },
+  {
+    "city": "Surajpur"
+  },
+  {
+    "city": "Surat"
+  },
+  {
+    "city": "Surendranagar"
+  },
+  {
+    "city": "Surguja"
+  },
+  {
+    "city": "Tamala"
+  },
+  {
+    "city": "Tadepalligudem"
+  },
+  {
+    "city": "Tamenglong"
+  },
+  {
+    "city": "Tapi"
+  },
+  {
+    "city": "Tarn Taran"
+  },
+  {
+    "city": "Tawang"
+  },
+  {
+    "city": "Tehri Garhwal"
+  },
+  {
+    "city": "Tenkasi"
+  },
+  {
+    "city": "Thane"
+  },
+  {
+    "city": "Thanjavur"
+  },
+  {
+    "city": "Theni"
+  },
+  {
+    "city": "Thiruvallur"
+  },
+  {
+    "city": "Thiruvananthapuram"
+  },
+  {
+    "city": "Thiruvarur"
+  },
+  {
+    "city": "Thoothukudi"
+  },
+  {
+    "city": "Thoubal"
+  },
+  {
+    "city": "Thrissur"
+  },
+  {
+    "city": "Tikamgarh"
+  },
+  {
+    "city": "Tinsukia"
+  },
+  {
+    "city": "Tirap"
+  },
+  {
+    "city": "Tiruchirappalli"
+  },
+  {
+    "city": "Tirunelveli"
+  },
+  {
+    "city": "Tirupathur"
+  },
+  {
+    "city": "Tirupati"
+  },
+  {
+    "city": "Tiruppur"
+  },
+  {
+    "city": "Tiruvannamalai"
+  },
+  {
+    "city": "Tonk"
+  },
+  {
+    "city": "Tuensang"
+  },
+  {
+    "city": "Tumakuru"
+  },
+  {
+    "city": "Udaipur"
+  },
+  {
+    "city": "Udalguri"
+  },
+  {
+    "city": "Udham Singh Nagar"
+  },
+  {
+    "city": "Udhampur"
+  },
+  {
+    "city": "Udupi"
+  },
+  {
+    "city": "Ujjain"
+  },
+  {
+    "city": "Ukhrul"
+  },
+  {
+    "city": "Umaria"
+  },
+  {
+    "city": "Una"
+  },
+  {
+    "city": "Unakoti"
+  },
+  {
+    "city": "Unnao"
+  },
+  {
+    "city": "Upper Siang"
+  },
+  {
+    "city": "Upper Subansiri"
+  },
+  {
+    "city": "Uttar Dinajpur"
+  },
+  {
+    "city": "Uttara Kannada"
+  },
+  {
+    "city": "Uttarkashi"
+  },
+  {
+    "city": "Vadodara"
+  },
+  {
+    "city": "Vaishali"
+  },
+  {
+    "city": "Valsad"
+  },
+  {
+    "city": "Varanasi"
+  },
+  {
+    "city": "Vellore"
+  },
+  {
+    "city": "Vidisha"
+  },
+  {
+    "city": "Viluppuram"
+  },
+  {
+    "city": "Virudhunagar"
+  },
+  {
+    "city": "Visakhapatnam"
+  },
+  {
+    "city": "Vizianagaram"
+  },
+  {
+    "city": "Wanaparthy"
+  },
+  {
+    "city": "Warangal"
+  },
+  {
+    "city": "Wardha"
+  },
+  {
+    "city": "Washim"
+  },
+  {
+    "city": "Wayanad"
+  },
+  {
+    "city": "West Champaran"
+  },
+  {
+    "city": "West Delhi"
+  },
+  {
+    "city": "West Garo Hills"
+  },
+  {
+    "city": "West Godavari"
+  },
+  {
+    "city": "West Jaintia Hills"
+  },
+  {
+    "city": "West Kameng"
+  },
+  {
+    "city": "West Khasi Hills"
+  },
+  {
+    "city": "West Siang"
+  },
+  {
+    "city": "West Singhbhum"
+  },
+  {
+    "city": "West Tripura"
+  },
+  {
+    "city": "Wokha"
+  },
+  {
+    "city": "Yadadri Bhuvanagiri"
+  },
+  {
+    "city": "Yadgir"
+  },
+  {
+    "city": "Yamunanagar"
+  },
+  {
+    "city": "Yanam"
+  },
+  {
+    "city": "Yavatmal"
+  },
+  {
+    "city": "Zunheboto"
+  }
+]
